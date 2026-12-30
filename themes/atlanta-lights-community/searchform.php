@@ -1,0 +1,2 @@
+<?php $cla_search_id = wp_unique_id('cla-search-'); ?>
+<form role="search" method="get" class="page-search-form" action="<?php echo esc_url(home_url('/')); ?>"><label class="sr-only" for="<?php echo esc_attr($cla_search_id); ?>">Search the website</label><input id="<?php echo esc_attr($cla_search_id); ?>" type="search" name="s" placeholder="Search articles, services, and questions..." value="<?php echo esc_attr(get_search_query()); ?>" required><button type="submit" class="button-primary">Search <?php echo cla_icon('search',16); ?></button></form>
