@@ -1,3 +1,12 @@
-# Geovanne Navalta — WordPress Theme Projects\n\nThis repository contains original, reviewed WordPress projects.\n\n## Available complete theme releases\n\n- [Atlanta Lumina v1.2.2](themes/atlanta-lumina/) — all 20 original archived files, including theme templates, assets, setup code and documentation.\n\n- [Atlanta Lights Community v1.2.2 — source preview](themes/atlanta-lights-community/) — original application code, sanitized configuration, replacement illustrations, documentation and static tests. [Download installable source ZIP](downloads/Geovanne_Navalta_Atlanta_Lights_Community_v1.2.2_SOURCE_PREVIEW.zip). PHP lint and WordPress activation were not run.
+# Geovanne Navalta — WordPress Theme Projects
 
-The remaining archived themes are not included until client configuration and asset rights are verified. The original archives remain preserved. WordPress runtime testing has not been performed.\n
+This repository contains two original, reviewed WordPress source projects. It is not a collection of 34 published themes.
+
+## Available source projects
+
+- [Atlanta Lumina v1.2.2](themes/atlanta-lumina/) — archived theme source, including templates, assets, setup code and documentation.
+- [Atlanta Lights Community v1.2.2](themes/atlanta-lights-community/) — sanitized original application code, replacement illustrations, documentation and static tests. [Download source ZIP](downloads/Geovanne_Navalta_Atlanta_Lights_Community_v1.2.2_SOURCE_PREVIEW.zip).
+
+The remaining archived themes are excluded until client-specific configuration, content and asset rights are verified. The original private archives remain preserved. PHP lint and WordPress runtime activation have not been verified in the publication audit; use a staging environment for testing.
+
+Developer: [Geovanne Navalta](https://geovannenavalta.com/)
