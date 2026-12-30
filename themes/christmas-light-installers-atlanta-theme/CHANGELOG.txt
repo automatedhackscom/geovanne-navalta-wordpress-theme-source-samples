@@ -1,0 +1,110 @@
+v1.5.0 — October 22, 2026 — Scheduled 20-day editorial campaign
+- Preserve all existing v1.4.1 theme modules, design and public website logic.
+- Include 20 complete Atlanta Christmas light installation planning articles.
+- Import native WordPress posts with all original campaign SEO fields and slugs.
+- Schedule exactly 09:00 America/New_York on Oct 22–Nov 10, DST aware.
+- Add one-time admin-initiated auto import and safe manual repair/import controls.
+- Avoid overwriting any existing post (including renamed, edited, scheduled
+  or trashed campaign posts) and report collisions in the administrator view.
+- Create a Posts archive without replacing an existing editorial page.
+- Add only published article discoverability to homepage, footer and single post.
+- Add site-origin-correct contextual internal links and SEO plugin metadata.
+- No unapproved project imagery, testimonials, or unverifiable claims inserted.
+
+v1.4.1 — 2026-10-21 — 14-page Deep SEO Analysis follow-up
+- Fixed the five 67–69-character title templates using the audit's concise recommendations.
+- Added explicit privacy-policy title and complete meta description; theme-owned OG/Twitter tags use the same description.
+- Fixed the H1-to-H3 FAQ finding by using an H2 for the "Plan with confidence" section; kept appearance and all linked resources.
+- Added responsive sizes to header/footer logos, home hero, gallery and page hero; retained the LCP hero's eager/high priority and gallery lazy loading.
+- Linked verified Organization/HomeAndConstructionBusiness to WebSite.publisher when the owner has supplied an actual operator name.
+- Optional residential/commercial Service schema requires explicit verified installer model, genuine operator name and a service-specific owner checkbox; no fictional addresses, reviews or unverified service areas.
+- Added on-page contact next-step expectations and link to privacy policy. Original form processing remains unchanged.
+- All original menu, Lead Inbox, media-import, JS, templates and existing WordPress editor content behavior preserved.
+- Live WordPress, plugin, Search Console, mobile CWV, SMTP and business identity verification remain necessary.
+See SEO-AUDIT-v1.4.1-IMPLEMENTATION.txt for scope and acceptance checks.
+
+v1.4.0 — 2026-10-21 — Deep SEO audit remediation
+- Added stable clean-install visual fallbacks, a social preview image and fallback site icon; preserved the existing Media Library importer and automatic staged-file deletion.
+- Added approved-media registry mapping UI, fallback-only import quiet mode, guide hero mapping, and no-override branding safeguards.
+- Added real operator model settings, structured PostalAddress controls, plugin-aware single-source schema and Open Graph/Twitter fallback.
+- Enabled edited WordPress Home-page content and editable primary hero copy without changing current layout.
+- Added versioned explicit-approval page-copy migration workflow and authentic project-evidence fields.
+- Improved 404 Home/Contact actions, linked verified service areas, above-the-fold loading, blog bylines and BlogPosting markup.
+- Added controlled internal link normalization, editorial descriptions, shorter primary title templates, reduced font weights and updated v1.4.0 deployment documentation.
+- Owner verification and live WordPress checks remain required. See AUDIT-REMEDIATION-v1.4.0.txt.
+
+CHRISTMAS LIGHT INSTALLERS ATLANTA THEME — CHANGELOG
+
+Version 1.2.4 — Theme Folder Rename & Compatibility
+- Renamed ZIP root folder to christmas-light-installers-atlanta-theme.
+- Kept the WordPress display name "Christmas Light Installers Atlanta Theme".
+- Aligned the WordPress text domain to the new folder slug.
+- On direct activation from the legacy atlanta-lumina theme, copy any missing
+  theme mods (Customizer business details, logo, navigation locations).
+- Preserved all existing visual templates, content, hooks, forms, SEO markup,
+  functions, menus, media importer identifiers, screenshot, and image files.
+- Increased the asset/theme version to 1.2.4 for safe cache busting.
+- IMPORTANT: The renamed folder installs as a second WordPress theme and must
+  be activated. Check the site before deleting the legacy theme folder.
+
+Version 1.2.3 — WordPress Theme Identity & Preview
+- Added a 1200 × 900 screenshot.png derived from the supplied live homepage screenshot.
+- Changed Theme Name to Christmas Light Installers Atlanta Theme.
+- Set theme author to Geo with Author URI https://geovannenavalta.com/.
+- Updated theme description, relevant header fields, and admin-facing labels.
+- Replaced the public footer design credit with Metro Atlanta service wording.
+- Kept the existing atlanta-lumina folder, text domain, internal function prefix,
+  media importer mappings, navigation identifiers, and customizer option keys.
+- Bumped enqueued asset version to 1.2.3 to assist with cache refresh.
+
+Version 1.2.2 — IMAGE CAPTIONS & MEDIA DESCRIPTION REFINEMENT
+- Replaced legacy image-provenance notices on homepage and interior page templates
+  with helpful, property-focused Christmas lighting inspiration text.
+- Updated all ten image descriptions in the media manifest with distinct,
+  locally relevant, descriptive copy.
+- Added a targeted, one-time update for previously imported Media Library items.
+  Only fields that still contain the outdated wording are replaced; unrelated
+  manual metadata changes are preserved. Administrator access triggers the update.
+- Left menu structure, page content, existing image attachments, styling,
+  schema, contact form, and import/cleanup behavior unchanged.
+
+1.2.1 — Image editor independent import hotfix
+- Fixed all-image rollback when metadata generation or image resize support failed.
+- Supports safe original-resolution metadata fallback without GD/Imagick.
+- Adds thumbnail availability notices and PHP image editor diagnostics.
+- Limits attempts (not just successful imports) per request to avoid timeouts.
+- Keeps all previous theme page layouts, menus, forms, and existing media mappings.
+
+ATLANTA LUMINA — CHANGELOG
+
+Version 1.1.0 — Navigation and Header Redesign
+- Rebuilt the header as a compact, single-row desktop navigation with clean dropdowns.
+- Improved responsive breakpoints, mobile menu, submenu toggles and touch interaction.
+- Added menu ARIA labels/expanded states, keyboard Escape handling, focus feedback.
+- Organized default navigation into Home / Christmas Light Services / Service Areas /
+  About Us, with service, process, FAQ and contact submenus.
+- Added a functional #services anchor on the homepage.
+- On update, safely converts the unmodified v1.0.0 auto-generated flat menu to
+  the new hierarchy on the next WordPress admin page load. Custom menus are
+  deliberately never overwritten.
+- Existing pages, forms, metadata/schema, homepage sections and footer untouched.
+- Bumped theme and asset versions to 1.1.0 to refresh browser-side asset URLs.
+
+NOTE: Hosting/server/CDN caching may still need purging after installation.
+
+v1.2.0 — WordPress Media Library Import & Image Integration (2026-10-20)
+- Bundled 10 optimized WebP home/holiday lighting images plus supplied official transparent PNG logo and favicon.
+- Added one-time, resumable Media Library importer with WP-Cron, guarded batch processing, admin status/retry screen and de-duplication.
+- All 12 attachments receive distinct media titles, alt text, captions and descriptions; WebP data sourced from supplied CSV.
+- After each successful import, removes only that source image from theme/assets/import-staging/. Never deletes wp-content/uploads files.
+- Applies new custom logo and site icon once; avoids overwriting subsequent manual edits.
+- Replaced illustrated homepage hero and feature art with supplied WebP inspiration images.
+- Added residential, large-property and architectural concept imagery in service cards, a 10-image gallery and appropriate interior page hero images.
+- Populates page featured images where empty while preserving any custom featured images.
+- Preserved existing WordPress menus, lead form, SEO schema, original pages, and navigation JS.
+
+v1.3.0 (2026-10-21) — Report-led search-intent, safe lead storage and conversion readiness
+- Home and service landing-page intent, guide pages, contextual links, consent-gated GA4/GTM options, first-party attribution.
+- Admin-only Lead Inbox with qualification status and confirmation receipt; resilient even when email notification fails.
+- Owner-configurable verified service geography and better-matched illustrative commercial/permanent visuals.
+- Existing edited page records and custom menus remain untouched; see PPC-SEO-IMPLEMENTATION-CHECKLIST.txt.
