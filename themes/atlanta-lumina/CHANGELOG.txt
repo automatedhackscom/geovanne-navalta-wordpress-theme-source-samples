@@ -1,0 +1,45 @@
+Version 1.2.2 — IMAGE CAPTIONS & MEDIA DESCRIPTION REFINEMENT
+- Replaced legacy image-provenance notices on homepage and interior page templates
+  with helpful, property-focused Christmas lighting inspiration text.
+- Updated all ten image descriptions in the media manifest with distinct,
+  locally relevant, descriptive copy.
+- Added a targeted, one-time update for previously imported Media Library items.
+  Only fields that still contain the outdated wording are replaced; unrelated
+  manual metadata changes are preserved. Administrator access triggers the update.
+- Left menu structure, page content, existing image attachments, styling,
+  schema, contact form, and import/cleanup behavior unchanged.
+
+1.2.1 — Image editor independent import hotfix
+- Fixed all-image rollback when metadata generation or image resize support failed.
+- Supports safe original-resolution metadata fallback without GD/Imagick.
+- Adds thumbnail availability notices and PHP image editor diagnostics.
+- Limits attempts (not just successful imports) per request to avoid timeouts.
+- Keeps all previous theme page layouts, menus, forms, and existing media mappings.
+
+ATLANTA LUMINA — CHANGELOG
+
+Version 1.1.0 — Navigation and Header Redesign
+- Rebuilt the header as a compact, single-row desktop navigation with clean dropdowns.
+- Improved responsive breakpoints, mobile menu, submenu toggles and touch interaction.
+- Added menu ARIA labels/expanded states, keyboard Escape handling, focus feedback.
+- Organized default navigation into Home / Christmas Light Services / Service Areas /
+  About Us, with service, process, FAQ and contact submenus.
+- Added a functional #services anchor on the homepage.
+- On update, safely converts the unmodified v1.0.0 auto-generated flat menu to
+  the new hierarchy on the next WordPress admin page load. Custom menus are
+  deliberately never overwritten.
+- Existing pages, forms, metadata/schema, homepage sections and footer untouched.
+- Bumped theme and asset versions to 1.1.0 to refresh browser-side asset URLs.
+
+NOTE: Hosting/server/CDN caching may still need purging after installation.
+
+v1.2.0 — WordPress Media Library Import & Image Integration (2026-10-20)
+- Bundled 10 optimized WebP home/holiday lighting images plus supplied official transparent PNG logo and favicon.
+- Added one-time, resumable Media Library importer with WP-Cron, guarded batch processing, admin status/retry screen and de-duplication.
+- All 12 attachments receive distinct media titles, alt text, captions and descriptions; WebP data sourced from supplied CSV.
+- After each successful import, removes only that source image from theme/assets/import-staging/. Never deletes wp-content/uploads files.
+- Applies new custom logo and site icon once; avoids overwriting subsequent manual edits.
+- Replaced illustrated homepage hero and feature art with supplied WebP inspiration images.
+- Added residential, large-property and architectural concept imagery in service cards, a 10-image gallery and appropriate interior page hero images.
+- Populates page featured images where empty while preserving any custom featured images.
+- Preserved existing WordPress menus, lead form, SEO schema, original pages, and navigation JS.

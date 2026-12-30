@@ -1,0 +1,75 @@
+ATLANTA LUMINA 1.2.2 — AUTOMATIC IMAGE IMPORT
+Website: https://christmaslightinstallersatlanta.com/
+
+HOW TO INSTALL
+1. WordPress dashboard -> Appearance -> Themes -> Add Theme -> Upload Theme.
+   If Atlanta Lumina already exists, use the WordPress theme replace/update feature
+   (or overwrite the existing atlanta-lumina folder securely), then activate it.
+2. The importer begins on administrator page visits and via WordPress WP-Cron.
+   It handles a small batch per request to avoid PHP timeout during thumbnail generation.
+3. Go to Appearance -> Atlanta Media Import to see progress. The page will
+   automatically import the next batch when you visit it. Use "Run Next Import Batch"
+   if you want to accelerate the process. Continue until 12 / 12 and COMPLETE.
+4. Open Media -> Library to verify 10 WebP and 2 PNG attachments, each with a
+   title, Alt Text, Caption, and Description.
+5. Check Appearance -> Customize -> Site Identity for the logo and site icon.
+6. Check the homepage gallery and interior service pages on mobile/desktop.
+
+AUTOMATIC CLEANUP
+- Files are initially shipped inside assets/import-staging/ because the WordPress
+  installation needs these bytes before adding them to the Media Library.
+- For each image, the importer creates a WordPress attachment, generates metadata,
+  stores image SEO fields, then removes that staging file from the theme.
+- WordPress permanent uploads in wp-content/uploads/ ARE NEVER DELETED.
+- The staging directories are also removed when empty and writable.
+- If the hosting user cannot write to theme files, WordPress Media Library copies
+  will still exist but automatic cleanup may remain pending until permissions
+  are fixed. The status screen will show this explicitly.
+- WordPress Media Library images remain intact across future theme changes.
+- Existing media and content are not removed by this installer.
+
+RESUMABILITY / TROUBLESHOOTING
+- WP-Cron usually works when your site receives traffic; DISABLE_WP_CRON or
+  host firewall restrictions may delay background jobs. Admin visits and the
+  manual batch button work independently of WP-Cron.
+- An individual failed file is kept in assets/import-staging/ for retry.
+- PHP GD or Imagick must support WebP for optimal responsive thumbnail variants.
+- Keep the theme active until the complete state is shown; premature replacement
+  or deletion of its staging files would interrupt unfinished imports.
+- If Media Library status is complete but some images appear unchanged, purge
+  site/server/CDN caches or update them through the admin dashboard.
+
+IMAGE USE
+- The ten WebP images showcase residential holiday lighting inspiration.
+  Do not attribute them to completed customer projects without verification.
+- Hero: modern farmhouse. Service teasers: residential colonial, grand estate,
+  modern estate. Feature panel: luxury columned mansion. All ten in homepage gallery.
+- Matching inspiration images appear on residential/commercial/permanent lighting,
+  installation process, service areas, about, FAQ and contact page heroes.
+- Logo: site branding and Media Library; favicon: WordPress site icon.
+- For commercial or permanent lighting, any pictured seasonal house is an
+  residential lighting inspiration; it should not be used as proof of a
+  completed commercial or permanent lighting installation.
+
+CUSTOMIZATION
+- The importer changes Custom Logo and Site Icon ONCE on its initial run.
+  Manual changes made afterward remain respected.
+- Existing featured images on pages are never replaced. Matching media-pack
+  featured images are assigned only to pages with no featured image.
+- WordPress Media Library alt text may be manually edited later and the theme
+  will display the edited alt text (rather than overwriting it).
+
+DO NOT DELETE assets/import-staging/ MANUALLY BEFORE 12/12.
+
+VERSION 1.2.1 — HOST IMAGE EDITOR COMPATIBILITY
+- Fix: image imports were rolled back if thumbnail metadata generation failed.
+- The original PNG or WebP now remains usable with complete attachment metadata
+  (real dimensions, upload-relative path, title, alt, caption, description), even
+  when GD/Imagick image editors are unavailable or cannot handle the file.
+- WordPress-generated responsive sizes are retained when thumbnail tools work.
+- If no thumbnail encoder exists, Media Library displays original-resolution images.
+- Check Appearance -> Atlanta Media Import for image processing notices/diagnostics.
+- A staged file is removed ONLY after attachment and metadata are saved and verified.
+- The INSTALLER ZIP itself never shrinks. Theme staging files are cleaned on SERVER.
+- Re-uploading this theme may reintroduce staged images temporarily; the importer
+  will recognize existing attachments and clean the staged copies again.

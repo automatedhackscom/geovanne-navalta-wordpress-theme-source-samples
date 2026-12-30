@@ -1,0 +1,82 @@
+[
+  {
+    "path": "404.php",
+    "sha256": "c7dc2e226ddd5ab89ea640d63085065a4051057ffa27304914b9f8e4cc904690"
+  },
+  {
+    "path": "CHANGELOG.txt",
+    "sha256": "0300e2d416add9b9a0e7cbe45f8b366b44e31d9f9080e5abd37242968ac90437"
+  },
+  {
+    "path": "MEDIA-IMPORT-GUIDE.txt",
+    "sha256": "1c9a3240e4b7bd934f185773ab52e843537ff09bf01580ba7ae18e0ab2a79c76"
+  },
+  {
+    "path": "README.txt",
+    "sha256": "6eac019ec5dc9c3dc203623e678ffd29a7d2d3d6809542525aa63c0ecf0f9b8e"
+  },
+  {
+    "path": "assets/css/main.css",
+    "sha256": "6d2b34d5a972de875c639753e411246805af533742bb0fa5f7fdf6f382329ca9"
+  },
+  {
+    "path": "assets/img/holiday-home.svg",
+    "sha256": "ad85a5cf269c0c8172e508f01ea3941f48c5d0ec4939652059ac9589bf5964d6"
+  },
+  {
+    "path": "assets/img/light-details.svg",
+    "sha256": "df3b43ed2b90ca1bb145aceb55fd0be9d17c5ae7ec95bd45472ad2ff086897de"
+  },
+  {
+    "path": "assets/js/main.js",
+    "sha256": "0d631c15fbdb831c8efa712dfb8e22aad02b2c4a73ee87a626e4c22d92bacb40"
+  },
+  {
+    "path": "footer.php",
+    "sha256": "eb088125c49c3287ddd081940d9f161023daae95f36a19bac1fada59955e59df"
+  },
+  {
+    "path": "front-page.php",
+    "sha256": "7a2c909a014e5c83c94f7a00548ebce3d46649cf4e221b35b15e81262d4c5153"
+  },
+  {
+    "path": "functions.php",
+    "sha256": "2487c7cc25ac5a319c12d42930165599c70c44cd7b916eda2eb23e37052315c3"
+  },
+  {
+    "path": "header.php",
+    "sha256": "0b83cc035fbc407e1178f007dfc316468e966393f7f0aa8ad803e083ec73a90b"
+  },
+  {
+    "path": "inc/media-import.php",
+    "sha256": "b6765d65c37b096bb38be3c61134bce5efacad6fecd81157d219bd7aaacbc7ab"
+  },
+  {
+    "path": "inc/media-manifest.php",
+    "sha256": "97570528511392df1cb8fe5c43c8e8ad5ddb2aefca8b23303742c54e500649f2"
+  },
+  {
+    "path": "inc/navigation.php",
+    "sha256": "77bb116d88c8ca84523d4eb71c5c717abbe7a34bf62f6ced37c40c5c9ec148c8"
+  },
+  {
+    "path": "inc/page-data.php",
+    "sha256": "da1631d44a62ef91d95dfaf33bfd97017ea4a0e9f421c719107fda5c727a8863"
+  },
+  {
+    "path": "index.php",
+    "sha256": "6bef35211b43898a6cec1d828581a0aef20d29842ca020bbf32f48df14f8393a"
+  },
+  {
+    "path": "page.php",
+    "sha256": "8b54d50a4f4cfa2a51ddcaa080fbdd76987539564172de33ced684a73940fd7c"
+  },
+  {
+    "path": "single.php",
+    "sha256": "48876b562ec00bfcfb2efea4135b5c75dc767072c2a7a4d1ee4e24d91de767fa"
+  },
+  {
+    "path": "style.css",
+    "sha256": "81d91df1677a25217d98c6775103ff5baaf089c568dda91d0269a8e62b58fa7b"
+  }
+]

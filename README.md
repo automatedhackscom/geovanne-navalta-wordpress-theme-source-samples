@@ -1,2 +1,1 @@
-# geovanne-navalta-wordpress-theme-source-samples
-34 curated historical WordPress theme code samples by Geovanne Navalta. Portfolio source showcase; not installable themes.
+# Geovanne Navalta — WordPress Theme Projects\n\nThis repository contains original, reviewed WordPress projects.\n\n## Available complete theme releases\n\n- [Atlanta Lumina v1.2.2](themes/atlanta-lumina/) — all 20 original archived files, including theme templates, assets, setup code and documentation.\n\nThe remaining archived themes are not included until client configuration and asset rights are verified. The original archives remain preserved. WordPress runtime testing has not been performed.\n

@@ -1,0 +1,1 @@
+<?php get_header();?><main id="main"><section class="page-hero"><div class="container"><span class="kicker kicker-light">404 / PAGE NOT FOUND</span><h1>This light has <em>gone out.</em></h1><p>We couldn't find the page you were looking for.</p><?php echo al_cta('Back to Home','btn btn-light');?></div></section></main><?php get_footer();?>
